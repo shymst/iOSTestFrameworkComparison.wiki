@@ -43,13 +43,14 @@ describe("a dolphin") {
 ```
 
 - Exapmlesの `it` と Example groups の `describe` と `context`
-	- `describe` には「何をするか」を記述する
-		-  「〜〜する」という風に書くと書きやすい
+	- `describe` には「何のテストをするか」を記述する
 	- `context` には「どういった条件のテストをするのか」を記述する
-		-  「〜〜の場合」という風に書くと書きやすい
 	- `it` には「期待される結果」を記述する
-		-  「〜〜していること」という風に書くと書きやすい
 - describe, contextに関しては入れ子にして複数回使用できる
+
+_「〜について（`describe`） 〜の場合（`context`） 〜であること」（`it`）」というように 文章として読めるとよい_
+
+
 
 ### beforeEach と afterEach を使って Setup/Teardown のコードを共有する
 
